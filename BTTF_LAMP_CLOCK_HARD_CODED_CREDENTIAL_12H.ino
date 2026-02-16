@@ -29,8 +29,8 @@ int Hour = 0;
 int UTC = 2; // UTC + value in hour - Summer time
 int Display_backlight = 3; // Set displays brightness 0 to 7;
 
-const char *ssid     = "YOUR SSID HERE"; 
-const char *password = "WIFI PASSWORD HERE";
+const char *ssid     = Sasktel01CB 
+const char *password = Alexa@1127
 
 //======================================================================
 
